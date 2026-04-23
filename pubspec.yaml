@@ -1,0 +1,87 @@
+name: travel_app
+description: A comprehensive Flutter Travel Application with Firebase backend.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  firebase_storage: ^12.3.2
+  firebase_messaging: ^15.1.3
+  firebase_analytics: ^11.3.3
+  flutter_local_notifications: ^17.1.2
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Navigation
+  go_router: ^14.2.7
+
+  # UI & Animations
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  lottie: ^3.1.2
+  carousel_slider: ^5.0.0
+  smooth_page_indicator: ^1.2.0
+  flutter_rating_bar: ^4.0.1
+  google_fonts: ^6.2.1
+  flutter_svg: ^2.0.10+1
+  percent_indicator: ^4.2.3
+
+  # Maps & Location
+  google_maps_flutter: ^2.9.0
+  geolocator: ^13.0.1
+  geocoding: ^3.0.0
+
+  # Networking & Utilities
+  dio: ^5.7.0
+  intl: ^0.19.0
+  uuid: ^4.5.1
+  equatable: ^2.0.5
+  dartz: ^0.10.1
+
+  # Local Storage / Offline
+  shared_preferences: ^2.3.3
+
+  # Image Picker
+  image_picker: ^1.1.2
+
+  # Date Picker
+  table_calendar: ^3.1.2
+
+  # Animations
+  flutter_animate: ^4.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.13
+  riverpod_generator: ^2.4.3
+  mockito: ^5.4.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
